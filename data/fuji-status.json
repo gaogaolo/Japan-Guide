@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T02:30:47.853Z",
+  "updatedAt": "2026-12-22T04:04:35.002Z",
   "location": {
     "name": "Kawaguchiko / Fuji Five Lakes",
     "latitude": 35.4894,
@@ -15,28 +15,13 @@
   },
   "days": [
     {
-      "date": "2026-12-21",
-      "score": 31,
-      "verdict": "skip",
-      "precipitationProbability": 100,
-      "cloudCover": 53,
-      "windSpeed": 9,
-      "weatherCode": 73,
-      "jma": {
-        "weather": "雪か雨　昼過ぎ　から　くもり　後　晴れ",
-        "weatherCode": "361",
-        "precipitationProbability": 10,
-        "reliability": null
-      }
-    },
-    {
       "date": "2026-12-22",
-      "score": 99,
-      "verdict": "go",
-      "precipitationProbability": 2,
-      "cloudCover": 0,
-      "windSpeed": 5.6,
-      "weatherCode": 0,
+      "score": 61,
+      "verdict": "maybe",
+      "precipitationProbability": 51,
+      "cloudCover": 7,
+      "windSpeed": 6.2,
+      "weatherCode": 1,
       "jma": {
         "weather": "晴れ",
         "weatherCode": "100",
@@ -46,57 +31,72 @@
     },
     {
       "date": "2026-12-23",
-      "score": 70,
-      "verdict": "go",
-      "precipitationProbability": 20,
-      "cloudCover": 33,
-      "windSpeed": 5.1,
-      "weatherCode": 3,
+      "score": 55,
+      "verdict": "maybe",
+      "precipitationProbability": 44,
+      "cloudCover": 30,
+      "windSpeed": 7.4,
+      "weatherCode": 51,
       "jma": {
-        "weather": "晴れ　後　くもり",
+        "weather": "晴れ　夕方　から　くもり",
         "weatherCode": "111",
-        "precipitationProbability": null,
+        "precipitationProbability": 10,
         "reliability": null
       }
     },
     {
       "date": "2026-12-24",
-      "score": 17,
+      "score": 24,
       "verdict": "skip",
-      "precipitationProbability": 61,
-      "cloudCover": 48,
-      "windSpeed": 6.2,
-      "weatherCode": 61,
-      "jma": null
+      "precipitationProbability": 100,
+      "cloudCover": 34,
+      "windSpeed": 7.4,
+      "weatherCode": 63,
+      "jma": {
+        "weather": "くもり　一時　雨",
+        "weatherCode": "202",
+        "precipitationProbability": null,
+        "reliability": null
+      }
     },
     {
       "date": "2026-12-25",
-      "score": 9,
+      "score": 4,
       "verdict": "skip",
-      "precipitationProbability": 47,
+      "precipitationProbability": 55,
       "cloudCover": 88,
-      "windSpeed": 25.4,
+      "windSpeed": 25.2,
       "weatherCode": 51,
       "jma": null
     },
     {
       "date": "2026-12-26",
-      "score": 21,
+      "score": 17,
       "verdict": "skip",
-      "precipitationProbability": 47,
-      "cloudCover": 63,
-      "windSpeed": 26.3,
+      "precipitationProbability": 48,
+      "cloudCover": 69,
+      "windSpeed": 28.8,
       "weatherCode": 86,
       "jma": null
     },
     {
       "date": "2026-12-27",
-      "score": 47,
+      "score": 45,
       "verdict": "maybe",
-      "precipitationProbability": 35,
-      "cloudCover": 52,
-      "windSpeed": 11.1,
-      "weatherCode": 86,
+      "precipitationProbability": 43,
+      "cloudCover": 41,
+      "windSpeed": 12.2,
+      "weatherCode": 73,
+      "jma": null
+    },
+    {
+      "date": "2026-12-28",
+      "score": 89,
+      "verdict": "go",
+      "precipitationProbability": 0,
+      "cloudCover": 13,
+      "windSpeed": 11.6,
+      "weatherCode": 1,
       "jma": null
     }
   ]
